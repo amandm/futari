@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Futari: Talk Translator</title>
+<meta name="description" content="Hands-free English ⇄ Japanese conversation translator for iPhone. Private, offline, one button.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --ink: #3a2e39; --soft: #7a6a74; --bg1: #fff7ee; --bg2: #ffe1d2; --card: #ffffffcc; --blue: #2f9bea; --pink: #ec5c78; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #f4ecef; --soft: #c2b3bb; --bg1: #241d24; --bg2: #33242a; --card: #ffffff12; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.6 -apple-system, "Hiragino Sans", "Helvetica Neue", sans-serif; color: var(--ink);
+         background: linear-gradient(var(--bg1), var(--bg2)) fixed; min-height: 100vh; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 16px 64px; }
+  header { text-align: center; margin-bottom: 40px; }
+  header img { width: 120px; height: 120px; border-radius: 27px; box-shadow: 0 10px 30px #0002; }
+  h1 { font-size: 40px; margin: 20px 0 4px; letter-spacing: -0.5px; }
+  .tag { color: var(--soft); margin: 0; }
+  section { background: var(--card); border-radius: 22px; padding: 24px; margin: 16px 0; }
+  h2 { font-size: 20px; margin: 0 0 10px; }
+  ul { padding-left: 20px; margin: 0; }
+  li { margin: 4px 0; }
+  a { color: var(--blue); }
+  .ja { font-family: "Hiragino Sans", -apple-system, sans-serif; }
+  footer { text-align: center; color: var(--soft); font-size: 14px; margin-top: 32px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="Futari app icon: two smiling speech bubbles with A and あ">
+    <h1>Futari</h1>
+    <p class="tag">English ⇄ Japanese, hands-free · 英語⇄日本語、話すだけで翻訳</p>
+  </header>
+
+  <section>
+    <h2>How it works</h2>
+    <ul>
+      <li>Open the app and talk. Futari knows whether each phrase is English or Japanese.</li>
+      <li>Every phrase shows English on top and Japanese below.</li>
+      <li>One button: <b>Clear</b>. The conversation stays until you clear it.</li>
+      <li>Everything runs on your iPhone. No account, no internet needed after setup.</li>
+    </ul>
+  </section>
+
+  <section class="ja" lang="ja">
+    <h2>使い方</h2>
+    <ul>
+      <li>アプリを開いて話すだけ。英語か日本語かを自動で判別します。</li>
+      <li>フレーズごとに、上に英語、下に日本語を表示します。</li>
+      <li>ボタンはひとつ、「消去」だけ。会話は消去するまで残ります。</li>
+      <li>すべてiPhoneの中で処理します。準備のあとはアカウントもインターネットも不要です。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Help · よくある質問</h2>
+    <p><b>It says the models are missing.</b> Open Futari while connected to the internet and tap Download for speech recognition and translation. iOS stores them on your iPhone.<br>
+    <span class="ja" lang="ja"><b>モデルがないと表示される：</b>インターネットに接続した状態でFutariを開き、音声認識と翻訳の「ダウンロード」をタップしてください。</span></p>
+    <p><b>I have a new iPhone.</b> Download Futari again from the App Store with the same Apple Account. You won't be charged twice.<br>
+    <span class="ja" lang="ja"><b>新しいiPhoneにした：</b>同じAppleアカウントでApp Storeから再ダウンロードしてください。再度の支払いはありません。</span></p>
+    <p><b>Contact · お問い合わせ:</b> <a href="mailto:amandpmail@gmail.com">amandpmail@gmail.com</a></p>
+  </section>
+
+  <footer><a href="privacy.html">Privacy Policy · プライバシーポリシー</a></footer>
+</main>
+</body>
+</html>
